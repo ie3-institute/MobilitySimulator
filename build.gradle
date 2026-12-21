@@ -73,7 +73,7 @@ dependencies {
   testImplementation "org.apache.pekko:pekko-actor-typed_${scalaVersion}:${pekkoVersion}"
 
   /* Logging */
-  implementation 'ch.qos.logback:logback-classic:1.6.8'
+  implementation 'ch.qos.logback:logback-classic:1.6.10'
   implementation "com.typesafe.scala-logging:scala-logging_${scalaVersion}:4.0.0" // pekko scala logging
 
   /* Scala compiler plugin for static code analysis */
